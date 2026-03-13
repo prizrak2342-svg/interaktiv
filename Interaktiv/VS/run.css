@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    background: url('img/RUN.jpg') no-repeat center center fixed;
+    background-size: cover; /* фото масштабоване на весь екран */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+
+/* Header і footer прозорі */
+header, footer {
+    background: rgba(255, 255, 255, 0); /* прозорий */
+    color: #fff; /* текст білого кольору */
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Центральний бокс для фото */
+.photo-box {
+    width: 1280px;
+    height: 720px;
+    background: url('img/street.jpg') center/cover no-repeat; /* встав фото сюди */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+} 
+
+/* Бокс для тексту всередині фото-боксу */
+.text-box {
+    background: rgba(0,0,0,0.5); /* напівпрозорий чорний фон */
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Навігація у нижній частині фото-боксу */
+.navigation {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    background: rgba(0,0,0,0.35);
+    padding: 8px 12px;
+    border-radius: 8px;
+    z-index: 2;
+}
+.navigation a,
+.link-box {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    background: transparent;
+}
+.navigation a:hover,
+.link-box:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+header {
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    color: #fff; /* текст заголовку білий */
+}
+
+/* Стиль для посилань */
+header a {
+    color: #fff; /* білі посилання */
+    text-decoration: none; /* прибираємо підкреслення */
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+/* Ефект при наведенні */
+header a:hover {
+    color: #ffcc00; /* наприклад, жовтий при ховер */
+}
+
+/* Адаптивність для менших екранів */
+@media (max-width: 1400px) {
+    .photo-box {
+        width: 90%;
+        height: auto;
+        aspect-ratio: 16/9;
+    }
+}
